@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Omran",
+    "works": "Works",
+    "yaMakan": "Ya Makan",
+    "pressKit": "Press & Sponsorship",
+    "links": "Official Links",
+    "contact": "Contact",
+    "bookings": "Bookings & Sponsorship"
+  },
+  "hero": {
+    "tagline": "A Voice That Builds",
+    "title": "Omran AlBukaai",
+    "subtitle": "Syrian Artist & Architect — Where Sound Meets Architecture, Memory, and Place",
+    "ctaListen": "Listen Now",
+    "ctaWorks": "View Works",
+    "ctaContact": "Bookings & Sponsorship"
+  },
+  "about": {
+    "title": "About Omran",
+    "quickBio": "Syrian architect and singer born in Damascus in 2001. He began his artistic career in 2013 carrying the voice of refugees and the longing for home. Today he returns with work that closes the circle: from 'I Weep for Damascus' to 'Ya Makan — The Origin of Safety'.",
+    "fullBio": "Omran AlBukaai is a Syrian artist and architect who unites two languages: the language of song that builds bridges, and the language of architecture that builds walls. Born in Damascus in 2001, when pain descended upon his homeland, twelve-year-old Omran began to sing. He sang for refugees and for a bleeding nation, and his anthems crossed borders, reaching millions through major channels including MBC and TRT. His views exceeded fifteen million, and his songs 'I Weep for Damascus' and 'Refugee' became defining moments for an entire generation. Then the boy grew up in exile, studied architecture in Istanbul, and graduated carrying two tools: the builder's and the singer's. He returns today, not to weep for Damascus, but to sing for the return to it. Omran — whose name means civilization and construction in Arabic — believes that a voice builds as surely as stone.",
+    "stats": {
+      "views": "15M+ Views",
+      "years": "13 Years of Artistic Presence",
+      "languages": "3 Languages",
+      "works": "10+ Musical Works"
+    }
+  },
+  "yaMakan": {
+    "title": "Ya Makan",
+    "subtitle": "From an Anthem... to a National Image Project",
+    "tagline": "Ya Makan... The Origin of Safety",
+    "description": "A national artistic, cultural, and tourism project that transforms an anthem about safety and memory into a visual image of a returning Syria, by the voice of artist and architect Omran AlBukaai.",
+    "idea": "The anthem rests on a simple yet profound equation: Place = Safety. No slogans, no names, no partisanship; just a home, a mountain that completes a valley, cherished memories, and a closing verse that could be the title of an entire era: 'May the land endure for its people, and may peace prevail'.",
+    "ctaPartner": "Request Sponsorship File",
+    "ctaListen": "Listen to the Anthem",
+    "ctaDownloadPDF": "Download Proposal"
+  },
+  "works": {
+    "title": "Works",
+    "subtitle": "An Artistic Journey Since 2013"
+  },
+  "pressKit": {
+    "title": "Press & Sponsorship",
+    "subtitle": "Professional EPK for journalists, sponsors, and production companies"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "For bookings, sponsorship, media inquiries, and production",
+    "namePlaceholder": "Full Name",
+    "emailPlaceholder": "Email Address",
+    "typePlaceholder": "Request Type",
+    "orgPlaceholder": "Organization or Institution",
+    "messagePlaceholder": "Details of your request...",
+    "submit": "Send Request",
+    "types": {
+      "booking": "Concert / Event Booking",
+      "sponsorship": "Ya Makan Project Sponsorship",
+      "media": "Media Inquiry / Interview",
+      "production": "Production Collaboration",
+      "other": "Other"
+    }
+  },
+  "footer": {
+    "tagline": "A Voice That Builds",
+    "rights": "All rights reserved — Omran AlBukaai",
+    "officialLinks": "These are the only official links for Omran AlBukaai. Beware of impersonator accounts.",
+    "builtWith": "Official Website"
+  }
+}
