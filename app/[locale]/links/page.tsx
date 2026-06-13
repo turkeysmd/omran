@@ -144,16 +144,10 @@ export default async function LinksPage({
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center gap-4 rounded-2xl p-4 transition-all hover:scale-[1.02]"
+                  className="group flex items-center gap-4 rounded-2xl p-4 transition-all hover:scale-[1.02] hover:opacity-90"
                   style={{
                     background: colors.bg,
                     border: `1px solid ${colors.accent}22`,
-                  }}
-                  onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLElement).style.borderColor = `${colors.accent}55`;
-                  }}
-                  onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.borderColor = `${colors.accent}22`;
                   }}
                 >
                   <div
